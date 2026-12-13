@@ -1,4 +1,4 @@
-name: Deploy XNexaCloud
+name: Deploy NexaCloud
 on:
   push:
     branches: [main]
